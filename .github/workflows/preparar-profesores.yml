@@ -37,6 +37,8 @@ jobs:
           curl -fsSLo "$RUNNER_TEMP/$jar.sha1" "$maven/$jar.sha1"
           printf '%s  %s\n' "$(cat "$RUNNER_TEMP/$jar.sha1")" "$RUNNER_TEMP/$jar" | sha1sum -c -
           java -version
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends graphviz
           dot -V
           mapfile -t sources < <(printf '%s\n' "${paths[@]}" | sed -n '/\.wsd$/p')
           test "${#sources[@]}" -eq 18
