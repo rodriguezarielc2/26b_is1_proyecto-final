@@ -96,6 +96,13 @@ Centralizar y mantener actualizado el registro de profesores de la institución,
 
 ## 8. Modelado detallado
 
+### UC3 y UC4. Modificación y baja lógica
+
+- [UC3: modificar datos del profesor](profesores/uc3_modificar.md)
+- [UC4: dar de baja profesor](profesores/uc4_baja.md)
+- [Bloque B: estados de actualización y acuerdos pendientes](profesores/bloque_b.md)
+
+
 Los diagramas del bloque C se muestran a continuación con el enlace a su fuente UML. La [documentación complementaria del bloque C](profesores/bloque_c.md) desarrolla las condiciones y alternativas. Las secuencias representan responsabilidades lógicas propuestas, no servicios implementados.
 
 ### UC5. Consultar perfil propio
