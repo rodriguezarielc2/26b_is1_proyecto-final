@@ -155,6 +155,8 @@ La actualización se aplica únicamente al perfil vinculado a la sesión y a sus
 
 ### Acuerdos pendientes del bloque C
 
+Consulta la [propuesta de acuerdos de Profesores](profesores/acuerdos.md) para validar el vínculo con Inicio de sesión, la autoedición, los datos del padrón y los efectos de una baja.
+
 El vínculo cuenta/perfil se valida con E1. Los campos y permisos de autoedición se acuerdan con E1 y E3, y el ciclo común de actualización se coordina con el bloque B. La inclusión de los diagramas no declara resueltos esos acuerdos.
 
 ## 9. Diagramas de componentes y clases de M3
