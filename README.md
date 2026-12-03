@@ -102,6 +102,8 @@ Soporte y mantenimiento posterior: no se incluye un servicio permanente de sopor
 Estas exclusiones permiten establecer expectativas claras sobre los resultados del proyecto y evitar la incorporación de funcionalidades que excedan los recursos, el tiempo y los objetivos establecidos para su desarrollo.
 # IV. Requerimientos
 
+Consulta el [diccionario de datos y la trazabilidad de Calificaciones](./docs/architecture/DICCIONARIO_DE_DATOS.md) para ver qué campos respaldan los casos de uso.
+
 Los identificadores de esta sección corresponden al sistema completo. La [documentación de cada módulo](#índice-de-módulos) detalla sus casos de uso, datos y reglas. Los roles administrativos pendientes de conciliación se describen en [Autenticación y autorización](#autenticación-y-autorización).
 
 ## 4.1 Requerimientos funcionales (RF)
@@ -204,13 +206,13 @@ Inicio de sesión identifica al usuario y gestiona su sesión. Los permisos de o
 | [Calendario de exámenes](./modulos/m5_calendarioExs.md) | Administrador / Coordinador, Alumno, Profesor aplicador | El responsable programa y publica. El alumno consulta su calendario. El profesor aplicador consulta su calendario de aplicación y la lista de asistencia. |
 | [Aulas y grupos](./modulos/m8_Aulas.md) | Alumno, Profesor, Administrador / Coordinador | Alumno y profesor consultan disponibilidad y horarios. El profesor solicita espacio. El responsable administra y asigna los espacios. |
 | [Registro de calificaciones](./modulos/m8_calificaciones.md) | Profesor, Personal de Control Escolar, Alumno | El profesor captura calificaciones y asistencia y cierra actas de sus grupos. Control Escolar oficializa. El alumno consulta sus resultados y solicita revisión. |
-| [Catálogo de exámenes](./modulos/m9_catalogo_examenes.md) | Personal de Control Escolar, Profesor, Alumno | Profesor y alumno consultan los tipos activos y requisitos. El módulo asigna el alta y los cambios a Control Escolar. La responsabilidad debe conciliarse con Coordinación académica. |
+| [Catálogo de exámenes](./docs/modulos/m9_catalogo_examenes.md) | Coordinación académica, Profesor, Alumno | Coordinación administra tipos y requisitos según el modelo general de actores y el documento de Catálogo en `docs/modulos`. Profesor y alumno consultan los tipos activos y sus requisitos. |
 
 **Acuerdos pendientes**
 
-- Precisar con Inicio de sesión cómo se vincula la cuenta al perfil de Profesor y qué campos admite la autoedición.
+- Inicio de sesión y Profesores deben confirmar el identificador que vincula la cuenta al perfil y la lista de campos editables. La autoedición se limita al perfil vinculado. [Ficha de Profesores](./docs/modulos/m3_profesores.md#acuerdos-pendientes-del-bloque-c)
 - Conciliar los permisos administrativos de Inscripciones, Calendario y Aulas. Sus modelos usan la denominación «Administrador / Coordinador».
-- Conciliar la administración de tipos y requisitos de examen. El diagrama general de actores la atribuye a Coordinación académica, mientras que el módulo de Catálogo la asigna a Control Escolar.
+- Coordinar la actualización de la [ficha anterior de Catálogo](./modulos/m9_catalogo_examenes.md), que todavía atribuye a Control Escolar la administración de tipos. El modelo general y la ficha de `docs/modulos` ya coinciden en Coordinación académica.
 
 # Abreviaturas
 
